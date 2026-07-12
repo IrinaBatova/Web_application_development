@@ -1,0 +1,44 @@
+[project]
+name = "web-application-development"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Irina Batova",email = "BatIr_74_2@mail.ru"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.lint.dependencies]
+ruff = "^0.15.21"
+mypy = "^2.2.0"
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I"]
+ignore = []
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.mypy]
+# Указываем целевую версию Python
+python_version = "3.13"
+
+# Показывать коды ошибок в выводе (удобно, чтобы гуглить или отключать конкретные варнинги)
+show_error_codes = true
+
+# Включает строгий режим проверки (требует аннотации типов везде)
+#strict = true
+strict = false
+
+# Игнорировать ошибки импорта для библиотек, у которых нет встроенных типов данных
+ignore_missing_imports = true
