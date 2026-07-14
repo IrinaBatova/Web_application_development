@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- Настройка кодировки текста-->
+    <meta charset="UTF-8">
+    <!-- Подстраиваемся под ширину экрана смартфона или планшета-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Название страницы, пользователь увидит на вкладке браузера в самом верху-->
+    <title>Главная страница</title>
+    <!-- Подключаем Bootstrap CSS локальная папка проекта -->
+    <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!--растягиваем коробку до самого низа экрана-->
+    <div class="d-flex" style="min-height: 100vh;">
+
+    <!-- Левая зона коробки: тут будет боковое меню -->
+        <div class="bg-dark text-white p-3" style="width: 280px;">
+            <nav class="d-flex flex-column flex-shrink-0 p-3 text-white bg-dark" style="width: 280px;">
+
+                <!-- Заголовок меню -->
+                <a href="#" class="d-flex align-items-center mb-3 mb-md-0 text-white text-decoration-none">
+                    <span class="fs-4 fw-bold">🏠 Меню</span>
+                </a>
+                <hr class="text-secondary"> <!-- Разделительная линия -->
+
+                <!-- Список ссылок (Вертикальный блок) -->
+                <ul class="nav nav-pills flex-column mb-auto">
+                    <li class="nav-item">
+                        <!-- Класс 'active' красит кнопку в фирменный синий цвет -->
+                        <a href="#" class="nav-link active" aria-current="page">Главная</a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link text-white opacity-75">Категории</a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link text-white opacity-75">Заказы</a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link text-white opacity-75">Контакты</a>
+                    </li>
+                </ul>
+                <hr class="text-secondary">
+
+                <!-- Блок профиля пользователя в самом низу меню -->
+                <div class="dropdown">
+                    <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle" id="userMenu" data-bs-toggle="dropdown" aria-expanded="false">
+                        <span class="fs-5 me-2">👤</span>
+                        <strong>Пользователь</strong>
+                    </a>
+                    <!-- Выпадающее меню (откроется при клике благодаря Bootstrap JS) -->
+                    <ul class="dropdown-menu dropdown-menu-dark text-small shadow" aria-labelledby="userMenu">
+                        <li><a class="dropdown-item" href="#">Профиль</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Выход</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+
+    <!-- Правая зона коробки: тут будут заголовки и товары -->
+        <div class="flex-grow-1 bg-light text-dark p-5">
+
+            <!-- Блок заголовка по центру -->
+            <div class="text-center mb-5">
+                <h1 class="display-5 fw-bold text-dark">Контакты</h1>
+            </div>
+
+            <!-- Контейнер строки (Сетка) -->
+            <div class="row row-cols-1 row-cols-md-2 g-5 align-items-start justify-content-center">
+
+                <!-- ЛЕВАЯ КОЛОНКА: Форма обратной связи -->
+                <div class="col" style="max-width: 500px;">
+                    <div class="p-4 bg-white rounded shadow-sm">
+                        <form>
+                            <!-- Поле Имя -->
+                            <div class="mb-3">
+                                <label for="inputName" class="form-label small fw-bold text-secondary">Имя</label>
+                                <input type="text" class="form-control" id="inputName">
+                            </div>
+
+                            <!-- Поле Почта -->
+                            <div class="mb-3">
+                                <label for="inputEmail" class="form-label small fw-bold text-secondary">Почта</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-body-secondary">@</span>
+                                    <input type="email" class="form-control" id="inputEmail">
+                                </div>
+                            </div>
+
+                            <!-- Поле Сообщение -->
+                            <div class="mb-4">
+                                <label for="inputTextarea" class="form-label small fw-bold text-secondary">Сообщение</label>
+                                <textarea class="form-control" id="inputTextarea" rows="4"></textarea>
+                            </div>
+
+                            <!-- Кнопка Отправить -->
+                            <button type="submit" class="btn btn-primary px-4">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- ПРАВАЯ КОЛОНКА: Текстовый блок контактов -->
+                <div class="col" style="max-width: 500px;">
+                    <div class="p-2">
+                        <h3 class="fw-bold mb-3">Наши контакты</h3>
+                        <p class="text-dark mb-4" style="line-height: 1.6;">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                        </p>
+                        <p class="text-secondary small italic">
+                            While these feedback styles cannot be styled with CSS, you can still customize the feedback text through JavaScript.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Подключаем Bootstrap JS (нужен для выпадающего списка пользователя) -->
+    <script src="../static/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
