@@ -1,6 +1,6 @@
 # Импорт встроенной библиотеки для работы веб-сервера
-from http.server import BaseHTTPRequestHandler, HTTPServer
 import os  # для построения правильного пути к файлу
+from http.server import BaseHTTPRequestHandler, HTTPServer
 
 # Для начала определим настройки запуска
 hostName = "localhost"  # Адрес для доступа по сети
@@ -9,12 +9,12 @@ serverPort = 8080  # Порт для доступа по сети
 
 class MyServer(BaseHTTPRequestHandler):
     """
-        Специальный класс, который отвечает за
-        обработку входящих запросов от клиентов
+    Специальный класс, который отвечает за
+    обработку входящих запросов от клиентов
     """
 
     def do_GET(self):
-        """ Метод для обработки входящих GET-запросов """
+        """Метод для обработки входящих GET-запросов"""
 
         # 1. Задаем путь к файлу контактов относительно корня проекта
         file_path = os.path.join("src", "app", "templates", "contacts.html")
