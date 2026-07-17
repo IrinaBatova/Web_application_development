@@ -18,6 +18,12 @@ build-backend = "poetry.core.masonry.api"
 [tool.poetry.group.lint.dependencies]
 ruff = "^0.15.21"
 mypy = "^2.2.0"
+
+[tool.poetry.group.dev.dependencies]
+flake8 = "^7.3.0"
+black = "^26.5.1"
+isort = "^8.0.1"
+
 [tool.ruff]
 line-length = 120
 target-version = "py313"
@@ -33,12 +39,20 @@ quote-style = "double"
 # Указываем целевую версию Python
 python_version = "3.13"
 
-# Показывать коды ошибок в выводе (удобно, чтобы гуглить или отключать конкретные варнинги)
-show_error_codes = true
+[tool.black]
+line-length = 120
 
-# Включает строгий режим проверки (требует аннотации типов везде)
-#strict = true
-strict = false
+[tool.isort]
+profile = "black"
+line_length = 120
+py_version = 313
 
-# Игнорировать ошибки импорта для библиотек, у которых нет встроенных типов данных
-ignore_missing_imports = true
+## Показывать коды ошибок в выводе (удобно, чтобы гуглить или отключать конкретные варнинги)
+#show_error_codes = true
+#
+## Включает строгий режим проверки (требует аннотации типов везде)
+##strict = true
+#strict = false
+#
+## Игнорировать ошибки импорта для библиотек, у которых нет встроенных типов данных
+#ignore_missing_imports = true
