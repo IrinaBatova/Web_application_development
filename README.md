@@ -1,4 +1,4 @@
-# Проект "Web_application_development"
+# Проект "course-6-basics-web"
 
 ## Описание:
 
