@@ -2,15 +2,14 @@
 
 ## Описание:
 
-Проект "Web_application_development" - это контрольные работы на Python по разделу 6
-"Разработка веб-приложений на Django" в рамках обучения по программе 
-"Python-разработчик".
+Проект "course-6-basics-web" - это контрольная работа на Python по разделу 6 "Разработка веб-приложений на Django"
+урок 21.2 "Основы верстки" в рамках обучения по программе "Python-разработчик".
 
 ## Установка:
 
 1. Клонируйте репозиторий:
 ```
-git@github.com:IrinaBatova/Web_application_development.git
+git@github.com:IrinaBatova/course-6-basics-web.git
 ```
 
 2. Все данные о проекте находятся в файле:
